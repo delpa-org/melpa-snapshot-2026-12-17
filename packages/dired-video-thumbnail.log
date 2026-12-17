@@ -1,0 +1,21 @@
+
+ • Building package dired-video-thumbnail
+From https://github.com/captainflasmr/dired-video-thumbnail
+Updating /mnt/store/melpa/working/dired-video-thumbnail/
+Checking out 4f58108139412206a88833da4539afcf6f15eada
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/dired-video-thumbnail/
+  to /tmp/dired-video-thumbnail-oZxxif/dired-video-thumbnail-20261123.1354/
+    dired-video-thumbnail-transient.el -> dired-video-thumbnail-transient.el
+    dired-video-thumbnail.el -> dired-video-thumbnail.el
+  ! docs/dired-video-thumbnail.info -> dired-video-thumbnail.info
+  ! docs/dired-video-thumbnail.texi -> dired-video-thumbnail.texi
+Generating dired-video-thumbnail.info
+Created dired-video-thumbnail-20261123.1354.tar containing:
+  dired-video-thumbnail-20261123.1354/
+  dired-video-thumbnail-20261123.1354/dir
+  dired-video-thumbnail-20261123.1354/dired-video-thumbnail-pkg.el
+  dired-video-thumbnail-20261123.1354/dired-video-thumbnail-transient.el
+  dired-video-thumbnail-20261123.1354/dired-video-thumbnail.el
+  dired-video-thumbnail-20261123.1354/dired-video-thumbnail.info
+Built dired-video-thumbnail in 5.278s, finished at 2026-12-17T02:34:44+0000

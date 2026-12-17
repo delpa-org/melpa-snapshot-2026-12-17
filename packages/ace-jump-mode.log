@@ -1,0 +1,14 @@
+
+ • Building package ace-jump-mode
+From https://github.com/winterTTr/ace-jump-mode
+Updating /mnt/store/melpa/working/ace-jump-mode/
+Checking out be9afca392e6c3a069c8bd7fb2b1250f9957c760
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ace-jump-mode/
+  to /tmp/ace-jump-mode-3143Nh/ace-jump-mode-20261009.1328/
+    ace-jump-mode.el -> ace-jump-mode.el
+Created ace-jump-mode-20261009.1328.tar containing:
+  ace-jump-mode-20261009.1328/
+  ace-jump-mode-20261009.1328/ace-jump-mode-pkg.el
+  ace-jump-mode-20261009.1328/ace-jump-mode.el
+Built ace-jump-mode in 3.445s, finished at 2026-12-17T02:20:01+0000

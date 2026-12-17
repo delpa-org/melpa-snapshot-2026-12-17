@@ -1,0 +1,20 @@
+
+ • Building package selectric-mode
+From https://github.com/rbanffy/selectric-mode
+Updating /mnt/store/melpa/working/selectric-mode/
+Checking out 07fe846b2613415c22c24fdbc059027a1f77179b
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/selectric-mode/
+  to /tmp/selectric-mode-eoQTvi/selectric-mode-20261216.1948/
+    selectric-mode.el -> selectric-mode.el
+    ping.wav -> ping.wav
+    selectric-move.wav -> selectric-move.wav
+    selectric-type.wav -> selectric-type.wav
+Created selectric-mode-20261216.1948.tar containing:
+  selectric-mode-20261216.1948/
+  selectric-mode-20261216.1948/ping.wav
+  selectric-mode-20261216.1948/selectric-mode-pkg.el
+  selectric-mode-20261216.1948/selectric-mode.el
+  selectric-mode-20261216.1948/selectric-move.wav
+  selectric-mode-20261216.1948/selectric-type.wav
+Built selectric-mode in 4.085s, finished at 2026-12-17T03:26:38+0000

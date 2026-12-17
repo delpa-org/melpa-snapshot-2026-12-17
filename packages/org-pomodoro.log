@@ -1,0 +1,24 @@
+
+ • Building package org-pomodoro
+From https://github.com/marcinkoziej/org-pomodoro
+Updating /mnt/store/melpa/working/org-pomodoro/
+Checking out 1dacdcda7587866417a9b31ab5607b18d6c6f3c4
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-pomodoro/
+  to /tmp/org-pomodoro-FcFSMj/org-pomodoro-20261122.322/
+    org-pomodoro-pidgin.el -> org-pomodoro-pidgin.el
+    org-pomodoro.el -> org-pomodoro.el
+    resources => resources
+Created org-pomodoro-20261122.322.tar containing:
+  org-pomodoro-20261122.322/
+  org-pomodoro-20261122.322/org-pomodoro-pidgin.el
+  org-pomodoro-20261122.322/org-pomodoro-pkg.el
+  org-pomodoro-20261122.322/org-pomodoro.el
+  org-pomodoro-20261122.322/resources/
+  org-pomodoro-20261122.322/resources/bell.wav
+  org-pomodoro-20261122.322/resources/bell_multiple.wav
+  org-pomodoro-20261122.322/resources/bell_multiple_quiet.wav
+  org-pomodoro-20261122.322/resources/bell_quiet.wav
+  org-pomodoro-20261122.322/resources/tick.wav
+  org-pomodoro-20261122.322/resources/tick_quiet.wav
+Built org-pomodoro in 4.719s, finished at 2026-12-17T03:14:34+0000

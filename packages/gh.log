@@ -1,0 +1,48 @@
+
+ • Building package gh
+From https://github.com/sigma/gh.el
+Updating /mnt/store/melpa/working/gh/
+Checking out 480c00bab92a9dac29ad41875b6ac781d1bb105f
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/gh/
+  to /tmp/gh-hrnYSq/gh-20261214.1337/
+    gh-api.el -> gh-api.el
+    gh-auth.el -> gh-auth.el
+    gh-cache.el -> gh-cache.el
+    gh-comments.el -> gh-comments.el
+    gh-common.el -> gh-common.el
+    gh-gist.el -> gh-gist.el
+    gh-issue-comments.el -> gh-issue-comments.el
+    gh-issues.el -> gh-issues.el
+    gh-oauth.el -> gh-oauth.el
+    gh-orgs.el -> gh-orgs.el
+    gh-profile.el -> gh-profile.el
+    gh-pull-comments.el -> gh-pull-comments.el
+    gh-pulls.el -> gh-pulls.el
+    gh-repos.el -> gh-repos.el
+    gh-search.el -> gh-search.el
+    gh-url.el -> gh-url.el
+    gh-users.el -> gh-users.el
+    gh.el -> gh.el
+Created gh-20261214.1337.tar containing:
+  gh-20261214.1337/
+  gh-20261214.1337/gh-api.el
+  gh-20261214.1337/gh-auth.el
+  gh-20261214.1337/gh-cache.el
+  gh-20261214.1337/gh-comments.el
+  gh-20261214.1337/gh-common.el
+  gh-20261214.1337/gh-gist.el
+  gh-20261214.1337/gh-issue-comments.el
+  gh-20261214.1337/gh-issues.el
+  gh-20261214.1337/gh-oauth.el
+  gh-20261214.1337/gh-orgs.el
+  gh-20261214.1337/gh-pkg.el
+  gh-20261214.1337/gh-profile.el
+  gh-20261214.1337/gh-pull-comments.el
+  gh-20261214.1337/gh-pulls.el
+  gh-20261214.1337/gh-repos.el
+  gh-20261214.1337/gh-search.el
+  gh-20261214.1337/gh-url.el
+  gh-20261214.1337/gh-users.el
+  gh-20261214.1337/gh.el
+Built gh in 3.230s, finished at 2026-12-17T02:48:15+0000

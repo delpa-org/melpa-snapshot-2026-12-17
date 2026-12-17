@@ -1,0 +1,36 @@
+
+ • Building package apheleia
+From https://github.com/radian-software/apheleia
+Updating /mnt/store/melpa/working/apheleia/
+Checking out 3a837640d1b1f968616083d9c1503eab68ee5575
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/apheleia/
+  to /tmp/apheleia-djOFxn/apheleia-20261209.2036/
+    apheleia-dp.el -> apheleia-dp.el
+    apheleia-formatter-context.el -> apheleia-formatter-context.el
+    apheleia-formatters.el -> apheleia-formatters.el
+    apheleia-log.el -> apheleia-log.el
+    apheleia-rcs.el -> apheleia-rcs.el
+    apheleia-utils.el -> apheleia-utils.el
+    apheleia.el -> apheleia.el
+    scripts/formatters => scripts/formatters
+Created apheleia-20261209.2036.tar containing:
+  apheleia-20261209.2036/
+  apheleia-20261209.2036/apheleia-dp.el
+  apheleia-20261209.2036/apheleia-formatter-context.el
+  apheleia-20261209.2036/apheleia-formatters.el
+  apheleia-20261209.2036/apheleia-log.el
+  apheleia-20261209.2036/apheleia-pkg.el
+  apheleia-20261209.2036/apheleia-rcs.el
+  apheleia-20261209.2036/apheleia-utils.el
+  apheleia-20261209.2036/apheleia.el
+  apheleia-20261209.2036/scripts/
+  apheleia-20261209.2036/scripts/formatters/
+  apheleia-20261209.2036/scripts/formatters/apheleia-docformatter
+  apheleia-20261209.2036/scripts/formatters/apheleia-from-project-root
+  apheleia-20261209.2036/scripts/formatters/apheleia-mix-format
+  apheleia-20261209.2036/scripts/formatters/apheleia-npx
+  apheleia-20261209.2036/scripts/formatters/apheleia-phpcs
+  apheleia-20261209.2036/scripts/formatters/apheleia-pkl
+  apheleia-20261209.2036/scripts/formatters/pnp-bin.js
+Built apheleia in 3.376s, finished at 2026-12-17T02:21:28+0000

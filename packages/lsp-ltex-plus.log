@@ -1,0 +1,30 @@
+
+ • Building package lsp-ltex-plus
+From https://github.com/ltex-plus/emacs-ltex-plus
+Updating /mnt/store/melpa/working/lsp-ltex-plus/
+Checking out fc1c6917872532babe3d0a484d73bcd28a52244a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/lsp-ltex-plus/
+  to /tmp/lsp-ltex-plus-ZuBWHu/lsp-ltex-plus-20261216.1955/
+    lsp-ltex-plus-actions.el -> lsp-ltex-plus-actions.el
+    lsp-ltex-plus-bootstrap.el -> lsp-ltex-plus-bootstrap.el
+    lsp-ltex-plus-comint.el -> lsp-ltex-plus-comint.el
+    lsp-ltex-plus-conn.el -> lsp-ltex-plus-conn.el
+    lsp-ltex-plus-diag.el -> lsp-ltex-plus-diag.el
+    lsp-ltex-plus-doctor.el -> lsp-ltex-plus-doctor.el
+    lsp-ltex-plus-flycheck.el -> lsp-ltex-plus-flycheck.el
+    lsp-ltex-plus-settings.el -> lsp-ltex-plus-settings.el
+    lsp-ltex-plus.el -> lsp-ltex-plus.el
+Created lsp-ltex-plus-20261216.1955.tar containing:
+  lsp-ltex-plus-20261216.1955/
+  lsp-ltex-plus-20261216.1955/lsp-ltex-plus-actions.el
+  lsp-ltex-plus-20261216.1955/lsp-ltex-plus-bootstrap.el
+  lsp-ltex-plus-20261216.1955/lsp-ltex-plus-comint.el
+  lsp-ltex-plus-20261216.1955/lsp-ltex-plus-conn.el
+  lsp-ltex-plus-20261216.1955/lsp-ltex-plus-diag.el
+  lsp-ltex-plus-20261216.1955/lsp-ltex-plus-doctor.el
+  lsp-ltex-plus-20261216.1955/lsp-ltex-plus-flycheck.el
+  lsp-ltex-plus-20261216.1955/lsp-ltex-plus-pkg.el
+  lsp-ltex-plus-20261216.1955/lsp-ltex-plus-settings.el
+  lsp-ltex-plus-20261216.1955/lsp-ltex-plus.el
+Built lsp-ltex-plus in 3.839s, finished at 2026-12-17T03:03:06+0000

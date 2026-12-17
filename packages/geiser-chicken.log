@@ -1,0 +1,19 @@
+
+ • Building package geiser-chicken
+From https://codeberg.org/geiser/chicken
+Updating /mnt/store/melpa/working/geiser-chicken/
+Checking out b019678711ef29a06a049ec7f80598c24cc74a51
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/geiser-chicken/
+  to /tmp/geiser-chicken-46sQWx/geiser-chicken-20261106.1448/
+    geiser-chicken.el -> geiser-chicken.el
+    src => src
+Created geiser-chicken-20261106.1448.tar containing:
+  geiser-chicken-20261106.1448/
+  geiser-chicken-20261106.1448/geiser-chicken-pkg.el
+  geiser-chicken-20261106.1448/geiser-chicken.el
+  geiser-chicken-20261106.1448/src/
+  geiser-chicken-20261106.1448/src/geiser/
+  geiser-chicken-20261106.1448/src/geiser/chicken.scm
+  geiser-chicken-20261106.1448/src/geiser/chicken4.scm
+Built geiser-chicken in 2.767s, finished at 2026-12-17T02:47:57+0000

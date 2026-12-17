@@ -1,0 +1,14 @@
+
+ • Building package docsim
+From https://github.com/hrs/docsim.el
+Updating /mnt/store/melpa/working/docsim/
+Checking out 1441436621835eb9c6fe80bb07299043133f2942
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/docsim/
+  to /tmp/docsim-LEl3MA/docsim-20240906.421/
+    docsim.el -> docsim.el
+Created docsim-20240906.421.tar containing:
+  docsim-20240906.421/
+  docsim-20240906.421/docsim-pkg.el
+  docsim-20240906.421/docsim.el
+Built docsim in 2.938s, finished at 2026-12-17T02:35:21+0000

@@ -1,0 +1,42 @@
+
+ • Building package supersonic
+From https://github.com/systemfreund/supersonic.el
+Updating /mnt/store/melpa/working/supersonic/
+Checking out 625aa94ca30dea20bbe52728c1451df2c3807f57
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/supersonic/
+  to /tmp/supersonic-cuuYKh/supersonic-20261019.701/
+    supersonic-api.el -> supersonic-api.el
+    supersonic-art.el -> supersonic-art.el
+    supersonic-custom.el -> supersonic-custom.el
+    supersonic-jukebox.el -> supersonic-jukebox.el
+    supersonic-mpris.el -> supersonic-mpris.el
+    supersonic-mpv.el -> supersonic-mpv.el
+    supersonic-music-assistant-player.el -> supersonic-music-assistant-player.el
+    supersonic-music-assistant.el -> supersonic-music-assistant.el
+    supersonic-playback.el -> supersonic-playback.el
+    supersonic-poller.el -> supersonic-poller.el
+    supersonic-provider.el -> supersonic-provider.el
+    supersonic-subsonic.el -> supersonic-subsonic.el
+    supersonic-upnp.el -> supersonic-upnp.el
+    supersonic-waveform.el -> supersonic-waveform.el
+    supersonic.el -> supersonic.el
+Created supersonic-20261019.701.tar containing:
+  supersonic-20261019.701/
+  supersonic-20261019.701/supersonic-api.el
+  supersonic-20261019.701/supersonic-art.el
+  supersonic-20261019.701/supersonic-custom.el
+  supersonic-20261019.701/supersonic-jukebox.el
+  supersonic-20261019.701/supersonic-mpris.el
+  supersonic-20261019.701/supersonic-mpv.el
+  supersonic-20261019.701/supersonic-music-assistant-player.el
+  supersonic-20261019.701/supersonic-music-assistant.el
+  supersonic-20261019.701/supersonic-pkg.el
+  supersonic-20261019.701/supersonic-playback.el
+  supersonic-20261019.701/supersonic-poller.el
+  supersonic-20261019.701/supersonic-provider.el
+  supersonic-20261019.701/supersonic-subsonic.el
+  supersonic-20261019.701/supersonic-upnp.el
+  supersonic-20261019.701/supersonic-waveform.el
+  supersonic-20261019.701/supersonic.el
+Built supersonic in 3.410s, finished at 2026-12-17T03:31:22+0000

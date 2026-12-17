@@ -1,0 +1,16 @@
+
+ • Building package clj-refactor
+From https://github.com/clojure-emacs/clj-refactor.el
+Updating /mnt/store/melpa/working/clj-refactor/
+Checking out ead38a9757321a3ab6892709dc77dd01f3c3e533
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/clj-refactor/
+  to /tmp/clj-refactor-4SuYQu/clj-refactor-20261113.1336/
+    clj-refactor.el -> clj-refactor.el
+    CHANGELOG.md -> CHANGELOG.md
+Created clj-refactor-20261113.1336.tar containing:
+  clj-refactor-20261113.1336/
+  clj-refactor-20261113.1336/CHANGELOG.md
+  clj-refactor-20261113.1336/clj-refactor-pkg.el
+  clj-refactor-20261113.1336/clj-refactor.el
+Built clj-refactor in 3.939s, finished at 2026-12-17T02:27:48+0000

@@ -1,0 +1,14 @@
+
+ • Building package company-quickhelp
+From https://github.com/company-mode/company-quickhelp
+Updating /mnt/store/melpa/working/company-quickhelp/
+Checking out 0b438f27d1e2cce8cfe11e507364113eb7075c16
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/company-quickhelp/
+  to /tmp/company-quickhelp-i9ysjh/company-quickhelp-20261202.2105/
+    company-quickhelp.el -> company-quickhelp.el
+Created company-quickhelp-20261202.2105.tar containing:
+  company-quickhelp-20261202.2105/
+  company-quickhelp-20261202.2105/company-quickhelp-pkg.el
+  company-quickhelp-20261202.2105/company-quickhelp.el
+Built company-quickhelp in 3.029s, finished at 2026-12-17T02:29:16+0000

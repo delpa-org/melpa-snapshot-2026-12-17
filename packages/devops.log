@@ -1,0 +1,18 @@
+
+ • Building package devops
+From https://github.com/kpassapk/devops.el
+Updating /mnt/store/melpa/working/devops/
+Checking out 2f7b2fbc47d76891808b231435afe2a7fdeca75a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/devops/
+  to /tmp/devops-TOs9Sm/devops-20261203.2149/
+    devops-drift.el -> devops-drift.el
+    devops-lob.el -> devops-lob.el
+    devops.el -> devops.el
+Created devops-20261203.2149.tar containing:
+  devops-20261203.2149/
+  devops-20261203.2149/devops-drift.el
+  devops-20261203.2149/devops-lob.el
+  devops-20261203.2149/devops-pkg.el
+  devops-20261203.2149/devops.el
+Built devops in 4.511s, finished at 2026-12-17T02:33:43+0000

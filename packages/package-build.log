@@ -1,0 +1,22 @@
+
+ • Building package package-build
+From https://github.com/melpa/package-build
+Updating /mnt/store/melpa/working/package-build/
+Checking out ee618eb45d1b308bbb7f7ce99e575b00f8867f64
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/package-build/
+  to /tmp/package-build-k8IlRl/package-build-20261215.2141/
+    package-build-badges.el -> package-build-badges.el
+    package-build.el -> package-build.el
+    package-recipe-mode.el -> package-recipe-mode.el
+    package-recipe.el -> package-recipe.el
+    package-build.mk -> package-build.mk
+Created package-build-20261215.2141.tar containing:
+  package-build-20261215.2141/
+  package-build-20261215.2141/package-build-badges.el
+  package-build-20261215.2141/package-build-pkg.el
+  package-build-20261215.2141/package-build.el
+  package-build-20261215.2141/package-build.mk
+  package-build-20261215.2141/package-recipe-mode.el
+  package-build-20261215.2141/package-recipe.el
+Built package-build in 3.463s, finished at 2026-12-17T03:17:05+0000

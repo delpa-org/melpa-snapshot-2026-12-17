@@ -1,0 +1,16 @@
+
+ • Building package spdx
+From https://github.com/condy0919/spdx.el
+Updating /mnt/store/melpa/working/spdx/
+Checking out 53396ac5c357576e11461e62468edd10b02dc08c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/spdx/
+  to /tmp/spdx-FO7PGy/spdx-20261126.607/
+    spdx-data.el -> spdx-data.el
+    spdx.el -> spdx.el
+Created spdx-20261126.607.tar containing:
+  spdx-20261126.607/
+  spdx-20261126.607/spdx-data.el
+  spdx-20261126.607/spdx-pkg.el
+  spdx-20261126.607/spdx.el
+Built spdx in 3.532s, finished at 2026-12-17T03:30:10+0000

@@ -1,0 +1,18 @@
+
+ • Building package org-caldav
+From https://github.com/dengste/org-caldav
+Updating /mnt/store/melpa/working/org-caldav/
+Checking out da7964cbf063933774adc12e8a6d4931e4f5cbe9
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-caldav/
+  to /tmp/org-caldav-d5YiOt/org-caldav-20261125.354/
+    org-caldav.el -> org-caldav.el
+  ! doc/org-caldav.texi -> org-caldav.texi
+Generating org-caldav.info
+Created org-caldav-20261125.354.tar containing:
+  org-caldav-20261125.354/
+  org-caldav-20261125.354/dir
+  org-caldav-20261125.354/org-caldav-pkg.el
+  org-caldav-20261125.354/org-caldav.el
+  org-caldav-20261125.354/org-caldav.info
+Built org-caldav in 3.112s, finished at 2026-12-17T03:12:34+0000

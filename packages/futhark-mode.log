@@ -1,0 +1,26 @@
+
+ • Building package futhark-mode
+From https://github.com/diku-dk/futhark-mode
+Updating /mnt/store/melpa/working/futhark-mode/
+Checking out 70dec794df3e6a5535ae23b2a69ef98c1122d71a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/futhark-mode/
+  to /tmp/futhark-mode-EYwHNq/futhark-mode-20261017.852/
+    futhark-comint.el -> futhark-comint.el
+    futhark-dev.el -> futhark-dev.el
+    futhark-fmt.el -> futhark-fmt.el
+    futhark-highlight.el -> futhark-highlight.el
+    futhark-indent.el -> futhark-indent.el
+    futhark-mode.el -> futhark-mode.el
+    futhark-tools.el -> futhark-tools.el
+Created futhark-mode-20261017.852.tar containing:
+  futhark-mode-20261017.852/
+  futhark-mode-20261017.852/futhark-comint.el
+  futhark-mode-20261017.852/futhark-dev.el
+  futhark-mode-20261017.852/futhark-fmt.el
+  futhark-mode-20261017.852/futhark-highlight.el
+  futhark-mode-20261017.852/futhark-indent.el
+  futhark-mode-20261017.852/futhark-mode-pkg.el
+  futhark-mode-20261017.852/futhark-mode.el
+  futhark-mode-20261017.852/futhark-tools.el
+Built futhark-mode in 2.700s, finished at 2026-12-17T02:47:36+0000

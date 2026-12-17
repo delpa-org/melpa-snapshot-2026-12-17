@@ -1,0 +1,60 @@
+
+ • Building package mistty
+From https://github.com/szermatt/mistty
+Updating /mnt/store/melpa/working/mistty/
+Checking out 958228e8067372b2c24b19ff626d2ed3594e7188
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/mistty/
+  to /tmp/mistty-YgCeAd/mistty-20261214.1346/
+    mistty-accum-macros.el -> mistty-accum-macros.el
+    mistty-accum.el -> mistty-accum.el
+    mistty-alacritty.el -> mistty-alacritty.el
+    mistty-changeset.el -> mistty-changeset.el
+    mistty-custom.el -> mistty-custom.el
+    mistty-eterm.el -> mistty-eterm.el
+    mistty-install.el -> mistty-install.el
+    mistty-kbd.el -> mistty-kbd.el
+    mistty-launch.el -> mistty-launch.el
+    mistty-log.el -> mistty-log.el
+    mistty-nav.el -> mistty-nav.el
+    mistty-osc-colors.el -> mistty-osc-colors.el
+    mistty-osc7.el -> mistty-osc7.el
+    mistty-project.el -> mistty-project.el
+    mistty-prompt.el -> mistty-prompt.el
+    mistty-queue.el -> mistty-queue.el
+    mistty-scrolline.el -> mistty-scrolline.el
+    mistty-sync.el -> mistty-sync.el
+    mistty-term.el -> mistty-term.el
+    mistty-undo.el -> mistty-undo.el
+    mistty-util.el -> mistty-util.el
+    mistty.el -> mistty.el
+    mistty.texi -> mistty.texi
+Generating mistty.info
+Created mistty-20261214.1346.tar containing:
+  mistty-20261214.1346/
+  mistty-20261214.1346/dir
+  mistty-20261214.1346/mistty-accum-macros.el
+  mistty-20261214.1346/mistty-accum.el
+  mistty-20261214.1346/mistty-alacritty.el
+  mistty-20261214.1346/mistty-changeset.el
+  mistty-20261214.1346/mistty-custom.el
+  mistty-20261214.1346/mistty-eterm.el
+  mistty-20261214.1346/mistty-install.el
+  mistty-20261214.1346/mistty-kbd.el
+  mistty-20261214.1346/mistty-launch.el
+  mistty-20261214.1346/mistty-log.el
+  mistty-20261214.1346/mistty-nav.el
+  mistty-20261214.1346/mistty-osc-colors.el
+  mistty-20261214.1346/mistty-osc7.el
+  mistty-20261214.1346/mistty-pkg.el
+  mistty-20261214.1346/mistty-project.el
+  mistty-20261214.1346/mistty-prompt.el
+  mistty-20261214.1346/mistty-queue.el
+  mistty-20261214.1346/mistty-scrolline.el
+  mistty-20261214.1346/mistty-sync.el
+  mistty-20261214.1346/mistty-term.el
+  mistty-20261214.1346/mistty-undo.el
+  mistty-20261214.1346/mistty-util.el
+  mistty-20261214.1346/mistty.el
+  mistty-20261214.1346/mistty.info
+Built mistty in 20.186s, finished at 2026-12-17T03:06:56+0000

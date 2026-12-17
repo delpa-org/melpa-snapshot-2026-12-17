@@ -1,0 +1,20 @@
+
+ • Building package zenburn-theme
+From https://github.com/bbatsov/zenburn-emacs
+Updating /mnt/store/melpa/working/zenburn-theme/
+Checking out 1e19072e5abfe663f4c7a5b48a239d636654c6a2
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/zenburn-theme/
+  to /tmp/zenburn-theme-jiBq8g/zenburn-theme-20261129.732/
+    zenburn-high-contrast-theme.el -> zenburn-high-contrast-theme.el
+    zenburn-light-theme.el -> zenburn-light-theme.el
+    zenburn-select.el -> zenburn-select.el
+    zenburn-theme.el -> zenburn-theme.el
+Created zenburn-theme-20261129.732.tar containing:
+  zenburn-theme-20261129.732/
+  zenburn-theme-20261129.732/zenburn-high-contrast-theme.el
+  zenburn-theme-20261129.732/zenburn-light-theme.el
+  zenburn-theme-20261129.732/zenburn-select.el
+  zenburn-theme-20261129.732/zenburn-theme-pkg.el
+  zenburn-theme-20261129.732/zenburn-theme.el
+Built zenburn-theme in 5.006s, finished at 2026-12-17T03:40:43+0000

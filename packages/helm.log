@@ -1,0 +1,94 @@
+
+ • Building package helm
+From https://github.com/emacs-helm/helm
+Updating /mnt/store/melpa/working/helm/
+Checking out 9c7a28602a9571aff2ae43d07cd250a0c0f18404
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/helm/
+  to /tmp/helm-lrLkCE/helm-20261204.1930/
+    helm-adaptive.el -> helm-adaptive.el
+    helm-bookmark.el -> helm-bookmark.el
+    helm-buffers.el -> helm-buffers.el
+    helm-color.el -> helm-color.el
+    helm-command.el -> helm-command.el
+    helm-dabbrev.el -> helm-dabbrev.el
+    helm-easymenu.el -> helm-easymenu.el
+    helm-elisp.el -> helm-elisp.el
+    helm-epa.el -> helm-epa.el
+    helm-eshell.el -> helm-eshell.el
+    helm-eval.el -> helm-eval.el
+    helm-external.el -> helm-external.el
+    helm-fd.el -> helm-fd.el
+    helm-files.el -> helm-files.el
+    helm-find.el -> helm-find.el
+    helm-font.el -> helm-font.el
+    helm-for-files.el -> helm-for-files.el
+    helm-global-bindings.el -> helm-global-bindings.el
+    helm-grep.el -> helm-grep.el
+    helm-help.el -> helm-help.el
+    helm-id-utils.el -> helm-id-utils.el
+    helm-imenu.el -> helm-imenu.el
+    helm-info.el -> helm-info.el
+    helm-locate.el -> helm-locate.el
+    helm-man.el -> helm-man.el
+    helm-misc.el -> helm-misc.el
+    helm-mode.el -> helm-mode.el
+    helm-net.el -> helm-net.el
+    helm-occur.el -> helm-occur.el
+    helm-packages.el -> helm-packages.el
+    helm-regexp.el -> helm-regexp.el
+    helm-ring.el -> helm-ring.el
+    helm-semantic.el -> helm-semantic.el
+    helm-sys.el -> helm-sys.el
+    helm-tags.el -> helm-tags.el
+    helm-types.el -> helm-types.el
+    helm-utils.el -> helm-utils.el
+    helm-x-files.el -> helm-x-files.el
+    helm-x-icons.el -> helm-x-icons.el
+    helm.el -> helm.el
+    emacs-helm.sh -> emacs-helm.sh
+Created helm-20261204.1930.tar containing:
+  helm-20261204.1930/
+  helm-20261204.1930/emacs-helm.sh
+  helm-20261204.1930/helm-adaptive.el
+  helm-20261204.1930/helm-bookmark.el
+  helm-20261204.1930/helm-buffers.el
+  helm-20261204.1930/helm-color.el
+  helm-20261204.1930/helm-command.el
+  helm-20261204.1930/helm-dabbrev.el
+  helm-20261204.1930/helm-easymenu.el
+  helm-20261204.1930/helm-elisp.el
+  helm-20261204.1930/helm-epa.el
+  helm-20261204.1930/helm-eshell.el
+  helm-20261204.1930/helm-eval.el
+  helm-20261204.1930/helm-external.el
+  helm-20261204.1930/helm-fd.el
+  helm-20261204.1930/helm-files.el
+  helm-20261204.1930/helm-find.el
+  helm-20261204.1930/helm-font.el
+  helm-20261204.1930/helm-for-files.el
+  helm-20261204.1930/helm-global-bindings.el
+  helm-20261204.1930/helm-grep.el
+  helm-20261204.1930/helm-help.el
+  helm-20261204.1930/helm-id-utils.el
+  helm-20261204.1930/helm-imenu.el
+  helm-20261204.1930/helm-info.el
+  helm-20261204.1930/helm-locate.el
+  helm-20261204.1930/helm-man.el
+  helm-20261204.1930/helm-misc.el
+  helm-20261204.1930/helm-mode.el
+  helm-20261204.1930/helm-net.el
+  helm-20261204.1930/helm-occur.el
+  helm-20261204.1930/helm-packages.el
+  helm-20261204.1930/helm-pkg.el
+  helm-20261204.1930/helm-regexp.el
+  helm-20261204.1930/helm-ring.el
+  helm-20261204.1930/helm-semantic.el
+  helm-20261204.1930/helm-sys.el
+  helm-20261204.1930/helm-tags.el
+  helm-20261204.1930/helm-types.el
+  helm-20261204.1930/helm-utils.el
+  helm-20261204.1930/helm-x-files.el
+  helm-20261204.1930/helm-x-icons.el
+  helm-20261204.1930/helm.el
+Built helm in 4.647s, finished at 2026-12-17T02:51:35+0000

@@ -1,0 +1,18 @@
+
+ • Building package org-ml
+From https://github.com/ndwarshuis/org-ml
+Updating /mnt/store/melpa/working/org-ml/
+Checking out 099a7ab81b278f4ab59e409f436c696abade1741
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-ml/
+  to /tmp/org-ml-DAKj6Y/org-ml-20261206.2148/
+    init.el -> init.el
+    org-ml-macs.el -> org-ml-macs.el
+    org-ml.el -> org-ml.el
+Created org-ml-20261206.2148.tar containing:
+  org-ml-20261206.2148/
+  org-ml-20261206.2148/init.el
+  org-ml-20261206.2148/org-ml-macs.el
+  org-ml-20261206.2148/org-ml-pkg.el
+  org-ml-20261206.2148/org-ml.el
+Built org-ml in 5.723s, finished at 2026-12-17T03:14:07+0000

@@ -1,0 +1,22 @@
+
+ • Building package mcp-server-lib
+From https://github.com/laurynas-biveinis/mcp-server-lib.el
+Updating /mnt/store/melpa/working/mcp-server-lib/
+Checking out 6312629716b1db84636c82d4dbff932f50172b7c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/mcp-server-lib/
+  to /tmp/mcp-server-lib-dPAW9I/mcp-server-lib-20261216.712/
+    mcp-server-lib-commands.el -> mcp-server-lib-commands.el
+    mcp-server-lib-ert.el -> mcp-server-lib-ert.el
+    mcp-server-lib-metrics.el -> mcp-server-lib-metrics.el
+    mcp-server-lib.el -> mcp-server-lib.el
+    emacs-mcp-stdio.sh -> emacs-mcp-stdio.sh
+Created mcp-server-lib-20261216.712.tar containing:
+  mcp-server-lib-20261216.712/
+  mcp-server-lib-20261216.712/emacs-mcp-stdio.sh
+  mcp-server-lib-20261216.712/mcp-server-lib-commands.el
+  mcp-server-lib-20261216.712/mcp-server-lib-ert.el
+  mcp-server-lib-20261216.712/mcp-server-lib-metrics.el
+  mcp-server-lib-20261216.712/mcp-server-lib-pkg.el
+  mcp-server-lib-20261216.712/mcp-server-lib.el
+Built mcp-server-lib in 3.884s, finished at 2026-12-17T03:05:15+0000

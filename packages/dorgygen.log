@@ -1,0 +1,22 @@
+
+ • Building package dorgygen
+From https://github.com/drghirlanda/dorgygen
+Updating /mnt/store/melpa/working/dorgygen/
+Checking out 98bc02f5daaacf723a5908f1534597510bca3f95
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/dorgygen/
+  to /tmp/dorgygen-dtkpmU/dorgygen-20261103.1748/
+    dorgygen-c.el -> dorgygen-c.el
+    dorgygen-cpp.el -> dorgygen-cpp.el
+    dorgygen-elisp.el -> dorgygen-elisp.el
+    dorgygen-python.el -> dorgygen-python.el
+    dorgygen.el -> dorgygen.el
+Created dorgygen-20261103.1748.tar containing:
+  dorgygen-20261103.1748/
+  dorgygen-20261103.1748/dorgygen-c.el
+  dorgygen-20261103.1748/dorgygen-cpp.el
+  dorgygen-20261103.1748/dorgygen-elisp.el
+  dorgygen-20261103.1748/dorgygen-pkg.el
+  dorgygen-20261103.1748/dorgygen-python.el
+  dorgygen-20261103.1748/dorgygen.el
+Built dorgygen in 2.968s, finished at 2026-12-17T02:35:31+0000

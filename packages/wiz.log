@@ -1,0 +1,24 @@
+
+ • Building package wiz
+From https://github.com/zonuexe/emacs-wiz
+Updating /mnt/store/melpa/working/wiz/
+Checking out 157e873e97947dabb35f3bf0ee092547a05b9161
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/wiz/
+  to /tmp/wiz-vUgguD/wiz-20261126.350/
+    wiz-env.el -> wiz-env.el
+    wiz-key.el -> wiz-key.el
+    wiz-kwd.el -> wiz-kwd.el
+    wiz-pkgs.el -> wiz-pkgs.el
+    wiz-shortdoc.el -> wiz-shortdoc.el
+    wiz.el -> wiz.el
+Created wiz-20261126.350.tar containing:
+  wiz-20261126.350/
+  wiz-20261126.350/wiz-env.el
+  wiz-20261126.350/wiz-key.el
+  wiz-20261126.350/wiz-kwd.el
+  wiz-20261126.350/wiz-pkg.el
+  wiz-20261126.350/wiz-pkgs.el
+  wiz-20261126.350/wiz-shortdoc.el
+  wiz-20261126.350/wiz.el
+Built wiz in 2.875s, finished at 2026-12-17T03:39:12+0000

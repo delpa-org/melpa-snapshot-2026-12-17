@@ -1,0 +1,22 @@
+
+ • Building package sumibi
+From https://github.com/kiyoka/Sumibi
+Updating /mnt/store/melpa/working/sumibi/
+Checking out 15c31db659eb4978933c4d3ca034cf3f9ce02fff
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/sumibi/
+  to /tmp/sumibi-pprrRZ/sumibi-20261031.928/
+  ! lisp/sumibi-chinese.el -> sumibi-chinese.el
+  ! lisp/sumibi-decisions.el -> sumibi-decisions.el
+  ! lisp/sumibi-english-words.el -> sumibi-english-words.el
+  ! lisp/sumibi-localdic.el -> sumibi-localdic.el
+  ! lisp/sumibi.el -> sumibi.el
+Created sumibi-20261031.928.tar containing:
+  sumibi-20261031.928/
+  sumibi-20261031.928/sumibi-chinese.el
+  sumibi-20261031.928/sumibi-decisions.el
+  sumibi-20261031.928/sumibi-english-words.el
+  sumibi-20261031.928/sumibi-localdic.el
+  sumibi-20261031.928/sumibi-pkg.el
+  sumibi-20261031.928/sumibi.el
+Built sumibi in 7.714s, finished at 2026-12-17T03:31:22+0000

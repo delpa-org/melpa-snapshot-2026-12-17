@@ -1,0 +1,18 @@
+
+ • Building package ycmd
+From https://github.com/abingham/emacs-ycmd
+Updating /mnt/store/melpa/working/ycmd/
+Checking out 6f4f7384b82203cccf208e3ec09252eb079439f9
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ycmd/
+  to /tmp/ycmd-dPVPeq/ycmd-20190416.807/
+    ycmd.el -> ycmd.el
+    ycmd-eldoc.el -> ycmd-eldoc.el
+  ! contrib/ycmd-next-error.el -> ycmd-next-error.el
+Created ycmd-20190416.807.tar containing:
+  ycmd-20190416.807/
+  ycmd-20190416.807/ycmd-eldoc.el
+  ycmd-20190416.807/ycmd-next-error.el
+  ycmd-20190416.807/ycmd-pkg.el
+  ycmd-20190416.807/ycmd.el
+Built ycmd in 3.208s, finished at 2026-12-17T03:40:16+0000

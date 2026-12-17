@@ -1,0 +1,40 @@
+
+ • Building package neocaml
+From https://github.com/bbatsov/neocaml
+Updating /mnt/store/melpa/working/neocaml/
+Checking out 79644654fe453154498330a77be87cd17a760b22
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/neocaml/
+  to /tmp/neocaml-ta6RLC/neocaml-20261215.1832/
+    neocaml-common.el -> neocaml-common.el
+    neocaml-cram.el -> neocaml-cram.el
+    neocaml-dune-interaction.el -> neocaml-dune-interaction.el
+    neocaml-dune.el -> neocaml-dune.el
+    neocaml-menhir.el -> neocaml-menhir.el
+    neocaml-mlx.el -> neocaml-mlx.el
+    neocaml-neotop.el -> neocaml-neotop.el
+    neocaml-objinfo.el -> neocaml-objinfo.el
+    neocaml-ocamllex.el -> neocaml-ocamllex.el
+    neocaml-odoc.el -> neocaml-odoc.el
+    neocaml-opam.el -> neocaml-opam.el
+    neocaml-repl.el -> neocaml-repl.el
+    neocaml-utop.el -> neocaml-utop.el
+    neocaml.el -> neocaml.el
+Created neocaml-20261215.1832.tar containing:
+  neocaml-20261215.1832/
+  neocaml-20261215.1832/neocaml-common.el
+  neocaml-20261215.1832/neocaml-cram.el
+  neocaml-20261215.1832/neocaml-dune-interaction.el
+  neocaml-20261215.1832/neocaml-dune.el
+  neocaml-20261215.1832/neocaml-menhir.el
+  neocaml-20261215.1832/neocaml-mlx.el
+  neocaml-20261215.1832/neocaml-neotop.el
+  neocaml-20261215.1832/neocaml-objinfo.el
+  neocaml-20261215.1832/neocaml-ocamllex.el
+  neocaml-20261215.1832/neocaml-odoc.el
+  neocaml-20261215.1832/neocaml-opam.el
+  neocaml-20261215.1832/neocaml-pkg.el
+  neocaml-20261215.1832/neocaml-repl.el
+  neocaml-20261215.1832/neocaml-utop.el
+  neocaml-20261215.1832/neocaml.el
+Built neocaml in 4.695s, finished at 2026-12-17T03:09:15+0000

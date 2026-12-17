@@ -1,0 +1,18 @@
+
+ • Building package burnish
+From https://github.com/kickingvegas/burnish
+Updating /mnt/store/melpa/working/burnish/
+Checking out 17aba86a1d75153ea9ea04d3781e9f34a44fb19b
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/burnish/
+  to /tmp/burnish-ejov3E/burnish-20261204.1/
+  ! lisp/burnish.el -> burnish.el
+  ! docs/burnish.texi -> burnish.texi
+Generating burnish.info
+Created burnish-20261204.1.tar containing:
+  burnish-20261204.1/
+  burnish-20261204.1/burnish-pkg.el
+  burnish-20261204.1/burnish.el
+  burnish-20261204.1/burnish.info
+  burnish-20261204.1/dir
+Built burnish in 10.254s, finished at 2026-12-17T02:25:10+0000

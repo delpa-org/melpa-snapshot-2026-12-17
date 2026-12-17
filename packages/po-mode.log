@@ -1,0 +1,28 @@
+
+ • Building package po-mode
+From https://git.savannah.gnu.org/git/gettext/po-mode.git
+Updating /mnt/store/melpa/working/po-mode/
+Checking out be0c57e778fe90e71abe6a7e68d8961fa1782a97
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/po-mode/
+  to /tmp/po-mode-rfM7TX/po-mode-20261114.1902/
+    po-compat.el -> po-compat.el
+    po-mode.el -> po-mode.el
+    start-po.el -> start-po.el
+    fdl.texi -> fdl.texi
+    gpl.texi -> gpl.texi
+    po-mode.texi -> po-mode.texi
+Generating fdl.info
+Generating gpl.info
+Generating po-mode.info
+Created po-mode-20261114.1902.tar containing:
+  po-mode-20261114.1902/
+  po-mode-20261114.1902/dir
+  po-mode-20261114.1902/fdl.info
+  po-mode-20261114.1902/gpl.info
+  po-mode-20261114.1902/po-compat.el
+  po-mode-20261114.1902/po-mode-pkg.el
+  po-mode-20261114.1902/po-mode.el
+  po-mode-20261114.1902/po-mode.info
+  po-mode-20261114.1902/start-po.el
+Built po-mode in 12.503s, finished at 2026-12-17T03:19:25+0000

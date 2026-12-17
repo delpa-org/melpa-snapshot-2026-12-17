@@ -1,0 +1,32 @@
+
+ • Building package phony
+From https://github.com/ErikPrantare/phony.el
+Updating /mnt/store/melpa/working/phony/
+Checking out 52d11065c66b7606d79459768ac10ed56d7708ad
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/phony/
+  to /tmp/phony-vcCq8y/phony-20261209.2059/
+    phony-ag.el -> phony-ag.el
+    phony-core.el -> phony-core.el
+    phony-experimental.el -> phony-experimental.el
+    phony-model.el -> phony-model.el
+    phony-parser.el -> phony-parser.el
+    phony-pattern.el -> phony-pattern.el
+    phony-serialize-syntax.el -> phony-serialize-syntax.el
+    phony-stdlib.el -> phony-stdlib.el
+    phony-talon.el -> phony-talon.el
+    phony.el -> phony.el
+Created phony-20261209.2059.tar containing:
+  phony-20261209.2059/
+  phony-20261209.2059/phony-ag.el
+  phony-20261209.2059/phony-core.el
+  phony-20261209.2059/phony-experimental.el
+  phony-20261209.2059/phony-model.el
+  phony-20261209.2059/phony-parser.el
+  phony-20261209.2059/phony-pattern.el
+  phony-20261209.2059/phony-pkg.el
+  phony-20261209.2059/phony-serialize-syntax.el
+  phony-20261209.2059/phony-stdlib.el
+  phony-20261209.2059/phony-talon.el
+  phony-20261209.2059/phony.el
+Built phony in 3.137s, finished at 2026-12-17T03:18:30+0000

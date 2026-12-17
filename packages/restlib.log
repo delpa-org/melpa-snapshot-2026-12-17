@@ -1,0 +1,18 @@
+
+ • Building package restlib
+From https://github.com/kickingvegas/restlib
+Updating /mnt/store/melpa/working/restlib/
+Checking out d9948b64e53a78d2cdd6e91d05e402c6e9715485
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/restlib/
+  to /tmp/restlib-ZnEEpq/restlib-20261107.1941/
+  ! lisp/restlib.el -> restlib.el
+  ! docs/restlib.texi -> restlib.texi
+Generating restlib.info
+Created restlib-20261107.1941.tar containing:
+  restlib-20261107.1941/
+  restlib-20261107.1941/dir
+  restlib-20261107.1941/restlib-pkg.el
+  restlib-20261107.1941/restlib.el
+  restlib-20261107.1941/restlib.info
+Built restlib in 3.358s, finished at 2026-12-17T03:24:47+0000

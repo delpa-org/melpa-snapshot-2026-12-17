@@ -1,0 +1,35 @@
+
+ • Building package ekg
+From https://github.com/ahyatt/ekg
+Updating /mnt/store/melpa/working/ekg/
+Checking out 5bde44a1d055bd63c82dc9a7291317fec9a2cac3
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ekg/
+  to /tmp/ekg-TFX2Xi/ekg-20261123.1839/
+  ! doc/doclicense.texi -> doclicense.texi
+  ! doc/ekg.texi -> ekg.texi
+    ekg.el -> ekg.el
+    ekg-embedding.el -> ekg-embedding.el
+    ekg-llm.el -> ekg-llm.el
+    ekg-auto-save.el -> ekg-auto-save.el
+    ekg-org-roam.el -> ekg-org-roam.el
+    ekg-org.el -> ekg-org.el
+    ekg-apple-notes.el -> ekg-apple-notes.el
+    ekg-logseq.el -> ekg-logseq.el
+Generating doclicense.info
+Generating ekg.info
+Created ekg-20261123.1839.tar containing:
+  ekg-20261123.1839/
+  ekg-20261123.1839/dir
+  ekg-20261123.1839/doclicense.info
+  ekg-20261123.1839/ekg-apple-notes.el
+  ekg-20261123.1839/ekg-auto-save.el
+  ekg-20261123.1839/ekg-embedding.el
+  ekg-20261123.1839/ekg-llm.el
+  ekg-20261123.1839/ekg-logseq.el
+  ekg-20261123.1839/ekg-org-roam.el
+  ekg-20261123.1839/ekg-org.el
+  ekg-20261123.1839/ekg-pkg.el
+  ekg-20261123.1839/ekg.el
+  ekg-20261123.1839/ekg.info
+Built ekg in 9.227s, finished at 2026-12-17T02:37:22+0000

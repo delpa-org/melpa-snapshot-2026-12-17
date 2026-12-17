@@ -1,0 +1,16 @@
+
+ • Building package moonscript
+From https://github.com/k2052/moonscript-mode
+Updating /mnt/store/melpa/working/moonscript/
+Checking out 8c27a902b9319022126e14b5c328599fe46574ff
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/moonscript/
+  to /tmp/moonscript-0iMsHK/moonscript-20261023.2036/
+    moonscript-repl.el -> moonscript-repl.el
+    moonscript.el -> moonscript.el
+Created moonscript-20261023.2036.tar containing:
+  moonscript-20261023.2036/
+  moonscript-20261023.2036/moonscript-pkg.el
+  moonscript-20261023.2036/moonscript-repl.el
+  moonscript-20261023.2036/moonscript.el
+Built moonscript in 2.625s, finished at 2026-12-17T03:07:51+0000

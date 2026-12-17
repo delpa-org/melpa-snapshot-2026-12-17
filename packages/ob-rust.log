@@ -1,0 +1,16 @@
+
+ • Building package ob-rust
+From https://github.com/micanzhang/ob-rust
+Updating /mnt/store/melpa/working/ob-rust/
+Checking out be059d231fafeb24a658db212a55ccdc55c0c500
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ob-rust/
+  to /tmp/ob-rust-m9kaxJ/ob-rust-20220824.1923/
+    ob-rust.el -> ob-rust.el
+    test-ob-rust.el -> test-ob-rust.el
+Created ob-rust-20220824.1923.tar containing:
+  ob-rust-20220824.1923/
+  ob-rust-20220824.1923/ob-rust-pkg.el
+  ob-rust-20220824.1923/ob-rust.el
+  ob-rust-20220824.1923/test-ob-rust.el
+Built ob-rust in 2.815s, finished at 2026-12-17T03:11:21+0000

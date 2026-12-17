@@ -1,0 +1,22 @@
+
+ • Building package batppuccin
+From https://github.com/bbatsov/batppuccin-emacs
+Updating /mnt/store/melpa/working/batppuccin/
+Checking out 10d19e9762091726f0ade38c6a4488d07ac50d47
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/batppuccin/
+  to /tmp/batppuccin-hhGMIz/batppuccin-20261128.1346/
+    batppuccin-frappe-theme.el -> batppuccin-frappe-theme.el
+    batppuccin-latte-theme.el -> batppuccin-latte-theme.el
+    batppuccin-macchiato-theme.el -> batppuccin-macchiato-theme.el
+    batppuccin-mocha-theme.el -> batppuccin-mocha-theme.el
+    batppuccin.el -> batppuccin.el
+Created batppuccin-20261128.1346.tar containing:
+  batppuccin-20261128.1346/
+  batppuccin-20261128.1346/batppuccin-frappe-theme.el
+  batppuccin-20261128.1346/batppuccin-latte-theme.el
+  batppuccin-20261128.1346/batppuccin-macchiato-theme.el
+  batppuccin-20261128.1346/batppuccin-mocha-theme.el
+  batppuccin-20261128.1346/batppuccin-pkg.el
+  batppuccin-20261128.1346/batppuccin.el
+Built batppuccin in 3.508s, finished at 2026-12-17T02:23:11+0000

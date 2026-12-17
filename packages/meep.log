@@ -1,0 +1,40 @@
+
+ • Building package meep
+From https://codeberg.org/ideasman42/emacs-meep
+Updating /mnt/store/melpa/working/meep/
+Checking out 5e98148de6c2c77dacfd2a214b34e13ab16c98fd
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/meep/
+  to /tmp/meep-dIAjhC/meep-20261215.2342/
+    meep-preset-clojure-mode.el -> meep-preset-clojure-mode.el
+    meep-preset-cmake-mode.el -> meep-preset-cmake-mode.el
+    meep-preset-emacs-lisp-mode.el -> meep-preset-emacs-lisp-mode.el
+    meep-preset-haskell-mode.el -> meep-preset-haskell-mode.el
+    meep-preset-html-mode.el -> meep-preset-html-mode.el
+    meep-preset-lisp-mode.el -> meep-preset-lisp-mode.el
+    meep-preset-lua-mode.el -> meep-preset-lua-mode.el
+    meep-preset-markdown-mode.el -> meep-preset-markdown-mode.el
+    meep-preset-org-mode.el -> meep-preset-org-mode.el
+    meep-preset-rst-mode.el -> meep-preset-rst-mode.el
+    meep-preset-ruby-mode.el -> meep-preset-ruby-mode.el
+    meep-preset-scheme-mode.el -> meep-preset-scheme-mode.el
+    meep-region-mark.el -> meep-region-mark.el
+    meep.el -> meep.el
+Created meep-20261215.2342.tar containing:
+  meep-20261215.2342/
+  meep-20261215.2342/meep-pkg.el
+  meep-20261215.2342/meep-preset-clojure-mode.el
+  meep-20261215.2342/meep-preset-cmake-mode.el
+  meep-20261215.2342/meep-preset-emacs-lisp-mode.el
+  meep-20261215.2342/meep-preset-haskell-mode.el
+  meep-20261215.2342/meep-preset-html-mode.el
+  meep-20261215.2342/meep-preset-lisp-mode.el
+  meep-20261215.2342/meep-preset-lua-mode.el
+  meep-20261215.2342/meep-preset-markdown-mode.el
+  meep-20261215.2342/meep-preset-org-mode.el
+  meep-20261215.2342/meep-preset-rst-mode.el
+  meep-20261215.2342/meep-preset-ruby-mode.el
+  meep-20261215.2342/meep-preset-scheme-mode.el
+  meep-20261215.2342/meep-region-mark.el
+  meep-20261215.2342/meep.el
+Built meep in 4.485s, finished at 2026-12-17T03:05:22+0000

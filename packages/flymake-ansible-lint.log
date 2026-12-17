@@ -1,0 +1,14 @@
+
+ • Building package flymake-ansible-lint
+From https://github.com/jamescherti/flymake-ansible-lint.el
+Updating /mnt/store/melpa/working/flymake-ansible-lint/
+Checking out b3a542564bdc83ce3992ec3500022b1ef9f6195a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/flymake-ansible-lint/
+  to /tmp/flymake-ansible-lint-oTL5zk/flymake-ansible-lint-20261031.30/
+    flymake-ansible-lint.el -> flymake-ansible-lint.el
+Created flymake-ansible-lint-20261031.30.tar containing:
+  flymake-ansible-lint-20261031.30/
+  flymake-ansible-lint-20261031.30/flymake-ansible-lint-pkg.el
+  flymake-ansible-lint-20261031.30/flymake-ansible-lint.el
+Built flymake-ansible-lint in 4.855s, finished at 2026-12-17T02:45:18+0000

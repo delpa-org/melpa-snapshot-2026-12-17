@@ -1,0 +1,40 @@
+
+ • Building package emcp
+From https://codeberg.org/martenlienen/emcp
+Updating /mnt/store/melpa/working/emcp/
+Checking out 834c90a2ab14f2edac5ef15fe159d85d3dd996e4
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/emcp/
+  to /tmp/emcp-LZtZCi/emcp-20261201.1700/
+    emcp-buffers.el -> emcp-buffers.el
+    emcp-confirm.el -> emcp-confirm.el
+    emcp-core.el -> emcp-core.el
+    emcp-debug.el -> emcp-debug.el
+    emcp-http.el -> emcp-http.el
+    emcp-info.el -> emcp-info.el
+    emcp-screenshot.el -> emcp-screenshot.el
+    emcp-server-manager.el -> emcp-server-manager.el
+    emcp-tools-eval.el -> emcp-tools-eval.el
+    emcp-tools-send-keys.el -> emcp-tools-send-keys.el
+    emcp-tools.el -> emcp-tools.el
+    emcp-uri.el -> emcp-uri.el
+    emcp.el -> emcp.el
+    emacs.svg -> emacs.svg
+Created emcp-20261201.1700.tar containing:
+  emcp-20261201.1700/
+  emcp-20261201.1700/emacs.svg
+  emcp-20261201.1700/emcp-buffers.el
+  emcp-20261201.1700/emcp-confirm.el
+  emcp-20261201.1700/emcp-core.el
+  emcp-20261201.1700/emcp-debug.el
+  emcp-20261201.1700/emcp-http.el
+  emcp-20261201.1700/emcp-info.el
+  emcp-20261201.1700/emcp-pkg.el
+  emcp-20261201.1700/emcp-screenshot.el
+  emcp-20261201.1700/emcp-server-manager.el
+  emcp-20261201.1700/emcp-tools-eval.el
+  emcp-20261201.1700/emcp-tools-send-keys.el
+  emcp-20261201.1700/emcp-tools.el
+  emcp-20261201.1700/emcp-uri.el
+  emcp-20261201.1700/emcp.el
+Built emcp in 6.832s, finished at 2026-12-17T02:39:13+0000

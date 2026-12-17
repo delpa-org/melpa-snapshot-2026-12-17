@@ -1,0 +1,14 @@
+
+ • Building package denote-project-notes
+From https://git.sr.ht/~swflint/denote-project-notes
+Updating /mnt/store/melpa/working/denote-project-notes/
+Checking out f48cc3cc08233e574ab40b8c2671a5b6c0fc1ebd
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/denote-project-notes/
+  to /tmp/denote-project-notes-ADgr4q/denote-project-notes-20261029.1347/
+    denote-project-notes.el -> denote-project-notes.el
+Created denote-project-notes-20261029.1347.tar containing:
+  denote-project-notes-20261029.1347/
+  denote-project-notes-20261029.1347/denote-project-notes-pkg.el
+  denote-project-notes-20261029.1347/denote-project-notes.el
+Built denote-project-notes in 10.731s, finished at 2026-12-17T02:33:27+0000

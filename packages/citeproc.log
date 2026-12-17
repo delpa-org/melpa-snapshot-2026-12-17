@@ -1,0 +1,64 @@
+
+ • Building package citeproc
+From https://github.com/andras-simonyi/citeproc-el
+Updating /mnt/store/melpa/working/citeproc/
+Checking out fdcc71160492dbdd2395325bc37f9aa943b82e43
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/citeproc/
+  to /tmp/citeproc-2JPSlG/citeproc-20261110.914/
+    citeproc-biblatex.el -> citeproc-biblatex.el
+    citeproc-bibtex.el -> citeproc-bibtex.el
+    citeproc-choose.el -> citeproc-choose.el
+    citeproc-cite.el -> citeproc-cite.el
+    citeproc-context.el -> citeproc-context.el
+    citeproc-date.el -> citeproc-date.el
+    citeproc-disamb.el -> citeproc-disamb.el
+    citeproc-formatters.el -> citeproc-formatters.el
+    citeproc-generic-elements.el -> citeproc-generic-elements.el
+    citeproc-itemdata.el -> citeproc-itemdata.el
+    citeproc-itemgetters.el -> citeproc-itemgetters.el
+    citeproc-lib.el -> citeproc-lib.el
+    citeproc-locale.el -> citeproc-locale.el
+    citeproc-macro.el -> citeproc-macro.el
+    citeproc-name.el -> citeproc-name.el
+    citeproc-number.el -> citeproc-number.el
+    citeproc-prange.el -> citeproc-prange.el
+    citeproc-proc.el -> citeproc-proc.el
+    citeproc-rt.el -> citeproc-rt.el
+    citeproc-s.el -> citeproc-s.el
+    citeproc-sort.el -> citeproc-sort.el
+    citeproc-style.el -> citeproc-style.el
+    citeproc-subbibs.el -> citeproc-subbibs.el
+    citeproc-term.el -> citeproc-term.el
+    citeproc-test-human.el -> citeproc-test-human.el
+    citeproc.el -> citeproc.el
+Created citeproc-20261110.914.tar containing:
+  citeproc-20261110.914/
+  citeproc-20261110.914/citeproc-biblatex.el
+  citeproc-20261110.914/citeproc-bibtex.el
+  citeproc-20261110.914/citeproc-choose.el
+  citeproc-20261110.914/citeproc-cite.el
+  citeproc-20261110.914/citeproc-context.el
+  citeproc-20261110.914/citeproc-date.el
+  citeproc-20261110.914/citeproc-disamb.el
+  citeproc-20261110.914/citeproc-formatters.el
+  citeproc-20261110.914/citeproc-generic-elements.el
+  citeproc-20261110.914/citeproc-itemdata.el
+  citeproc-20261110.914/citeproc-itemgetters.el
+  citeproc-20261110.914/citeproc-lib.el
+  citeproc-20261110.914/citeproc-locale.el
+  citeproc-20261110.914/citeproc-macro.el
+  citeproc-20261110.914/citeproc-name.el
+  citeproc-20261110.914/citeproc-number.el
+  citeproc-20261110.914/citeproc-pkg.el
+  citeproc-20261110.914/citeproc-prange.el
+  citeproc-20261110.914/citeproc-proc.el
+  citeproc-20261110.914/citeproc-rt.el
+  citeproc-20261110.914/citeproc-s.el
+  citeproc-20261110.914/citeproc-sort.el
+  citeproc-20261110.914/citeproc-style.el
+  citeproc-20261110.914/citeproc-subbibs.el
+  citeproc-20261110.914/citeproc-term.el
+  citeproc-20261110.914/citeproc-test-human.el
+  citeproc-20261110.914/citeproc.el
+Built citeproc in 4.040s, finished at 2026-12-17T02:27:25+0000

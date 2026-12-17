@@ -1,0 +1,14 @@
+
+ • Building package org-inline-anim
+From https://github.com/shg/org-inline-anim.el
+Updating /mnt/store/melpa/working/org-inline-anim/
+Checking out eee0ce91fe9abfd1c85fcfbd5d388cb29b6db32d
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-inline-anim/
+  to /tmp/org-inline-anim-i4XvGs/org-inline-anim-20261119.2323/
+    org-inline-anim.el -> org-inline-anim.el
+Created org-inline-anim-20261119.2323.tar containing:
+  org-inline-anim-20261119.2323/
+  org-inline-anim-20261119.2323/org-inline-anim-pkg.el
+  org-inline-anim-20261119.2323/org-inline-anim.el
+Built org-inline-anim in 4.317s, finished at 2026-12-17T03:13:35+0000

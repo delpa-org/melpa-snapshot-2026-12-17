@@ -1,0 +1,24 @@
+
+ • Building package chezmoi
+From https://github.com/harrison-p-l/chezmoi.el
+Updating /mnt/store/melpa/working/chezmoi/
+Checking out a7382020a929274e07b5318af9ba7dd8d64300b7
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/chezmoi/
+  to /tmp/chezmoi-URQCTj/chezmoi-20261112.1857/
+    chezmoi-core.el -> chezmoi-core.el
+    chezmoi-dired.el -> chezmoi-dired.el
+    chezmoi-ediff.el -> chezmoi-ediff.el
+    chezmoi-process.el -> chezmoi-process.el
+    chezmoi-template.el -> chezmoi-template.el
+    chezmoi.el -> chezmoi.el
+Created chezmoi-20261112.1857.tar containing:
+  chezmoi-20261112.1857/
+  chezmoi-20261112.1857/chezmoi-core.el
+  chezmoi-20261112.1857/chezmoi-dired.el
+  chezmoi-20261112.1857/chezmoi-ediff.el
+  chezmoi-20261112.1857/chezmoi-pkg.el
+  chezmoi-20261112.1857/chezmoi-process.el
+  chezmoi-20261112.1857/chezmoi-template.el
+  chezmoi-20261112.1857/chezmoi.el
+Built chezmoi in 3.044s, finished at 2026-12-17T02:26:57+0000

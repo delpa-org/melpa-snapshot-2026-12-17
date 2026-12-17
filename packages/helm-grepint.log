@@ -1,0 +1,14 @@
+
+ • Building package helm-grepint
+From https://github.com/kopoli/helm-grepint
+Updating /mnt/store/melpa/working/helm-grepint/
+Checking out 9aec98428823b749eb14d2c8512b46b59ca9f8ca
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/helm-grepint/
+  to /tmp/helm-grepint-rl5IkF/helm-grepint-20200811.1616/
+    helm-grepint.el -> helm-grepint.el
+Created helm-grepint-20200811.1616.tar containing:
+  helm-grepint-20200811.1616/
+  helm-grepint-20200811.1616/helm-grepint-pkg.el
+  helm-grepint-20200811.1616/helm-grepint.el
+Built helm-grepint in 4.865s, finished at 2026-12-17T02:52:25+0000
